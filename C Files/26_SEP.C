@@ -1,6 +1,10 @@
-void main()
+//Number of Digits
+#include<stdio.h>
+#include<conio.h>
+
+int main()
 {
-     long n,c=0,prd=1;              ////Coaching MULTIPLY
+     long n,c=0,prd=1;             
      clrscr();
      printf("Enter Number : ");
      scanf("%ld",&n);
@@ -10,6 +14,7 @@ void main()
 	   c++;
 	   prd=prd*c;
      }
-     printf("Number of Digits : %ld\n",prd);
+     printf("Number of Digits : %ld\n",c);
      getch();
-}
+     return 0;
+ }

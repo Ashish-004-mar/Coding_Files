@@ -1,3 +1,5 @@
+//Add Two Numbers using Pointer
+
 #include<stdio.h>
 
 void point_add()

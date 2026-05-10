@@ -1,7 +1,7 @@
-//Even & Odd from 2 numbers//
+// Program to check if two numbers are even or odd
 #include<stdio.h>
 #include<conio.h>
-void main()
+int main()
 {
  int a,b;
  clrscr();
@@ -24,4 +24,5 @@ void main()
     printf("%d is odd & %d is even",a,b);
   }
   getch();
+  return 0;
 }

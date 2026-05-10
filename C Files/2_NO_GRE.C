@@ -1,4 +1,4 @@
-//Is Number Greater than//
+//Is Number Greater than
 #include<stdio.h>
 #include<conio.h>
 void main()

@@ -1,6 +1,8 @@
+// C program to check whether a number is Armstrong number or not
+
 #include<stdio.h>
-main()
-{									//ARMSTRONG NUMBER
+int main()
+{									
 	long r,num,arm=0,n,c=0;
 	int count=0;
 	printf("Enter any Number : ");
