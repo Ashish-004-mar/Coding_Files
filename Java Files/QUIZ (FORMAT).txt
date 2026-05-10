@@ -1,0 +1,16 @@
+System.out.println("\nQ4. C Language developed at _____");
+System.out.println("\n1). AT & T's Bell Laboratories of USA in 1972B.\n2). AT & T's Bell Laboratories of USA in 1970C.\n3). Sun Microsystems in 1973D.\n4). Cambridge University in 1972");
+System.out.print("\nEnter Option : ");
+ch=s.nextInt();
+if(ch3==1)
+{
+	System.out.println("\nCorrect Answer");
+	c=c+5;
+	System.out.println("Points Scored : "+c);
+}
+else
+{
+	System.out.println("\nWrong Answer");
+	c=c-5;
+	System.out.println("Points Scored : "+c);	
+}
